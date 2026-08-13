@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Family Tree</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%B3%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">🌳</span>
+        <h1 id="tree-title">Family Tree</h1>
+      </div>
+
+      <div class="search-wrap">
+        <input
+          id="search"
+          type="text"
+          placeholder="Search for a person…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <ul id="search-results" hidden></ul>
+      </div>
+
+      <nav class="topnav">
+        <button id="nav-home" title="Return to the root person">🏠 Home</button>
+        <button id="nav-back" title="Back">←</button>
+        <button id="nav-fwd" title="Forward">→</button>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="stage">
+        <div class="focal-bar">
+          <span class="focal-label">Point of view:</span>
+          <strong id="focal-name">—</strong>
+        </div>
+
+        <svg id="chart" xmlns="http://www.w3.org/2000/svg"></svg>
+
+        <div class="chart-controls">
+          <div class="depth-ctl">
+            <span class="depth-title">Ancestors</span>
+            <button id="anc-minus" title="Fewer ancestor generations">−</button>
+            <span id="anc-depth-val" class="depth-val">4</span>
+            <button id="anc-plus" title="More ancestor generations">+</button>
+          </div>
+          <div class="depth-ctl">
+            <span class="depth-title">Descendants</span>
+            <button id="desc-minus" title="Fewer descendant generations">−</button>
+            <span id="desc-depth-val" class="depth-val">4</span>
+            <button id="desc-plus" title="More descendant generations">+</button>
+          </div>
+          <div class="zoom-ctl">
+            <button id="zoom-out" title="Zoom out">−</button>
+            <button id="zoom-fit" title="Fit to screen">⤢</button>
+            <button id="zoom-in" title="Zoom in">+</button>
+          </div>
+        </div>
+
+        <div class="hint">
+          Click any person to see the tree from <em>their</em> point of view · drag to
+          pan · scroll to zoom
+        </div>
+      </section>
+
+      <aside id="panel" class="panel">
+        <button id="panel-toggle" title="Show / hide details">›</button>
+        <div id="detail" class="detail"></div>
+      </aside>
+    </main>
+
+    <script src="js/vendor/d3.v7.min.js"></script>
+    <script src="data/family-data.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/tree.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

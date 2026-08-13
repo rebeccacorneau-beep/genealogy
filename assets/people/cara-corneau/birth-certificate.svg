@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="620" viewBox="0 0 480 620">
+  <rect width="480" height="620" fill="#fffdf8" stroke="#a99b7f" stroke-width="4"/>
+  <rect x="20" y="20" width="440" height="580" fill="none" stroke="#cbbfa8" stroke-width="2"/>
+  <text x="240" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#7c5a34">Certificate of Birth</text>
+  <line x1="70" y1="120" x2="410" y2="120" stroke="#cbbfa8"/>
+  <text x="70" y="200" font-family="Georgia,serif" font-size="18" fill="#6b6157">Name: _____________________________</text>
+  <text x="70" y="260" font-family="Georgia,serif" font-size="18" fill="#6b6157">Date of Birth: _____________________</text>
+  <text x="70" y="320" font-family="Georgia,serif" font-size="18" fill="#6b6157">Place of Birth: ____________________</text>
+  <text x="70" y="380" font-family="Georgia,serif" font-size="18" fill="#6b6157">Parents: ___________________________</text>
+  <text x="240" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#b08a5a">Sample document — replace with a real scan</text>
+</svg>
